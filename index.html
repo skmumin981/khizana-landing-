@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khizana — Design Wardrobes. Win Clients. In Minutes.</title>
+  <meta name="description"
+    content="Khizana is the smart wardrobe design platform for UAE and GCC workshops. Measure, generate, customize, and get client approval in minutes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,300;1,9..144,400;1,9..144,700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════ NAV ═══════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" fill="none">
+          <rect x="2" y="2" width="14" height="30" rx="3" fill="#C8A96E" />
+          <rect x="18" y="2" width="14" height="30" rx="3" fill="#C8A96E" opacity="0.45" />
+          <rect x="14" y="2" width="4" height="30" fill="white" />
+          <circle cx="11" cy="17" r="1.8" fill="white" />
+          <circle cx="23" cy="17" r="1.8" fill="white" />
+        </svg>
+        <span class="logo-word">khizana</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#steps" id="nl-steps">How it works</a></li>
+        <li><a href="#workflow" id="nl-workflow">Features</a></li>
+        <li><a href="#trust" id="nl-trust">Why us</a></li>
+        <li><a href="#pricing" id="nl-pricing">Pricing</a></li>
+      </ul>
+
+      <div class="nav-ctas">
+        <a href="#" class="nav-link-btn" id="nav-signin">Sign in</a>
+        <a href="#cta" class="btn-primary nav-btn" id="nav-start">Start Free</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mob-menu" id="mob-menu">
+    <a href="#steps">How it works</a>
+    <a href="#workflow">Features</a>
+    <a href="#trust">Why us</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#" class="mob-signin">Sign in</a>
+    <a href="#cta" class="btn-primary mob-cta">Start Free →</a>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════════ HERO ═══════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+
+      <div class="container hero-container">
+
+        <!-- Centered Top Text -->
+        <div class="hero-text-center">
+          <div class="hero-pill reveal-up" id="hero-pill">
+            <span class="pill-dot"></span>
+            Built for UAE &amp; GCC Workshops
+          </div>
+
+          <h1 class="hero-h1 reveal-up d1" id="hero-h1">
+            Design wardrobes &amp; win clients
+            <em>in minutes.</em>
+          </h1>
+
+          <p class="hero-p reveal-up d2" id="hero-p">
+            From site measurement to client-approved proposal — one seamless platform replaces scattered sketches,
+            WhatsApp chaos, and days of waiting.
+          </p>
+
+          <div class="hero-btns reveal-up d3" id="hero-btns">
+            <a href="#cta" class="btn-primary btn-lg" id="h-cta1">
+              Start Designing Free
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#steps" class="btn-outline btn-lg" id="h-cta2">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                <circle cx="9" cy="9" r="7.5" stroke="currentColor" stroke-width="1.2" />
+                <path d="M7.2 6.2l4.6 2.8-4.6 2.8V6.2z" fill="currentColor" />
+              </svg>
+              See how it works
+            </a>
+          </div>
+
+          <div class="hero-trust reveal-up d4" id="hero-trust">
+            <div class="ht-item"><strong>500+</strong><span>Workshops</span></div>
+            <div class="ht-sep"></div>
+            <div class="ht-item"><strong>3</strong><span>Countries</span></div>
+            <div class="ht-sep"></div>
+            <div class="ht-item"><strong>95%</strong><span>Faster quotes</span></div>
+          </div>
+        </div>
+
+        <!-- Dashboard Showcase -->
+        <div class="hero-dashboard reveal-up d2" id="hero-dashboard">
+          <div class="dash-browser">
+            <div class="browser-chrome">
+              <div class="bc-dots">
+                <span class="bcd red"></span>
+                <span class="bcd yellow"></span>
+                <span class="bcd green"></span>
+              </div>
+              <div class="bc-url">app.khizana.io/projects/villa-albarsha</div>
+            </div>
+            <div class="browser-screen">
+              <img src="dashboard_main.png" alt="Khizana platform – wardrobe design dashboard" class="dash-img"
+                id="dash-img-main" />
+              <div class="dash-overlay-card doc-card" id="hero-float-1" style="pointer-events:none;">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <circle cx="9" cy="9" r="7.5" fill="#22C55E" fill-opacity="0.15" />
+                  <path d="M5.5 9l2.5 2.5 5-5" stroke="#22C55E" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <div>
+                  <p class="doc-title">Design Generated</p>
+                  <p class="doc-sub">3 layouts · ready in 4s</p>
+                </div>
+              </div>
+              <div class="dash-overlay-card appr-card" id="hero-float-2">
+                <div class="appr-ava">A</div>
+                <div>
+                  <p class="doc-title">Client Approved ✓</p>
+                  <p class="doc-sub">Ahmed Al-Rashidi</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="dash-glow"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ BEFORE / AFTER ═══════════════════════ -->
+    <section class="before-after" id="before-after">
+      <div class="container">
+        <p class="ba-eyebrow reveal-up">The shift your workshop needs</p>
+        <div class="ba-grid">
+          <div class="ba-card ba-old reveal-left" id="ba-old">
+            <div class="ba-tag ba-tag-old">Before Khizana</div>
+            <ul class="ba-list">
+              <li><span class="ba-icon old-icon">✕</span> Manual sketches on paper</li>
+              <li><span class="ba-icon old-icon">✕</span> Scattered WhatsApp messages</li>
+              <li><span class="ba-icon old-icon">✕</span> Waiting days for the designer</li>
+              <li><span class="ba-icon old-icon">✕</span> Separate spreadsheet quotations</li>
+              <li><span class="ba-icon old-icon">✕</span> Endless client revisions</li>
+              <li><span class="ba-icon old-icon">✕</span> No professional presentation</li>
+            </ul>
+            <div class="ba-time ba-time-old">⏱ Days to close a project</div>
+          </div>
+
+          <div class="ba-arrow" aria-hidden="true">
+            <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+              <circle cx="26" cy="26" r="25" fill="#C8A96E" fill-opacity="0.12" stroke="#C8A96E" stroke-width="1.2" />
+              <path d="M19 26h14M29 21l5 5-5 5" stroke="#C8A96E" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="ba-card ba-new reveal-right" id="ba-new">
+            <div class="ba-tag ba-tag-new">With Khizana</div>
+            <ul class="ba-list">
+              <li><span class="ba-icon new-icon">✓</span> Digital room measurements</li>
+              <li><span class="ba-icon new-icon">✓</span> Instant layout generation</li>
+              <li><span class="ba-icon new-icon">✓</span> One-click 3D visualization</li>
+              <li><span class="ba-icon new-icon">✓</span> Auto-generated quotation</li>
+              <li><span class="ba-icon new-icon">✓</span> Beautiful client proposal</li>
+              <li><span class="ba-icon new-icon">✓</span> Online approval in minutes</li>
+            </ul>
+            <div class="ba-time ba-time-new">⚡ Minutes to close a project</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ FOUR STEPS (STANDALONE) ═══════════════════════ -->
+    <section class="four-steps" id="steps">
+      <div class="container">
+        <div class="fs-header reveal-up">
+          <span class="eyebrow">The Workflow</span>
+          <h2 class="fs-title">Four steps.<br /><em>One platform.</em></h2>
+          <p class="fs-sub">Everything your workshop needs, connected in a single digital flow.</p>
+        </div>
+
+        <div class="fs-grid">
+
+          <div class="fs-card reveal-up d1" id="fs-1">
+            <div class="fs-card-img">
+              <img src="step_measure.png" alt="Room measurement illustration" />
+            </div>
+            <div class="fs-card-body">
+              <div class="fs-num">01</div>
+              <div class="fs-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                  <rect x="4" y="4" width="24" height="24" rx="4" stroke="#C8A96E" stroke-width="1.8" />
+                  <path d="M10 16h12M16 10v12" stroke="#C8A96E" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Measure</h3>
+              <p>Capture client details and precise room dimensions. Every project starts clean and organised.</p>
+            </div>
+          </div>
+
+          <div class="fs-connector" aria-hidden="true">
+            <svg width="32" height="2" viewBox="0 0 32 2">
+              <line x1="0" y1="1" x2="32" y2="1" stroke="rgba(200,169,110,0.4)" stroke-width="1.5"
+                stroke-dasharray="4 3" />
+            </svg>
+          </div>
+
+          <div class="fs-card reveal-up d2" id="fs-2">
+            <div class="fs-card-img">
+              <img src="step_generate.png" alt="Wardrobe layout generation illustration" />
+            </div>
+            <div class="fs-card-body">
+              <div class="fs-num">02</div>
+              <div class="fs-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                  <path d="M6 26L14 10l6 8 4-5 5 13H6z" stroke="#C8A96E" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Generate</h3>
+              <p>Khizana instantly creates professional wardrobe layouts — no designer, no waiting.</p>
+            </div>
+          </div>
+
+          <div class="fs-connector" aria-hidden="true">
+            <svg width="32" height="2" viewBox="0 0 32 2">
+              <line x1="0" y1="1" x2="32" y2="1" stroke="rgba(200,169,110,0.4)" stroke-width="1.5"
+                stroke-dasharray="4 3" />
+            </svg>
+          </div>
+
+          <div class="fs-card reveal-up d3" id="fs-3">
+            <div class="fs-card-img">
+              <img src="step_customize.png" alt="Material and colour customization illustration" />
+            </div>
+            <div class="fs-card-body">
+              <div class="fs-num">03</div>
+              <div class="fs-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                  <circle cx="16" cy="16" r="10" stroke="#C8A96E" stroke-width="1.8" />
+                  <circle cx="16" cy="16" r="4" fill="#C8A96E" fill-opacity="0.4" stroke="#C8A96E" stroke-width="1.2" />
+                </svg>
+              </div>
+              <h3>Customize</h3>
+              <p>Adjust door styles, materials, colours, and interiors — live in 3D. Client sees exactly what they'll
+                get.</p>
+            </div>
+          </div>
+
+          <div class="fs-connector" aria-hidden="true">
+            <svg width="32" height="2" viewBox="0 0 32 2">
+              <line x1="0" y1="1" x2="32" y2="1" stroke="rgba(200,169,110,0.4)" stroke-width="1.5"
+                stroke-dasharray="4 3" />
+            </svg>
+          </div>
+
+          <div class="fs-card reveal-up d4" id="fs-4">
+            <div class="fs-card-img">
+              <img src="step_approve.png" alt="Client proposal approval illustration" />
+            </div>
+            <div class="fs-card-body">
+              <div class="fs-num">04</div>
+              <div class="fs-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                  <rect x="5" y="8" width="22" height="17" rx="3" stroke="#C8A96E" stroke-width="1.8" />
+                  <path d="M11 16l3.5 3.5 7-7" stroke="#C8A96E" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Present &amp; Approve</h3>
+              <p>Share a stunning proposal link. Client approves from their phone. Workshop documents auto-generated.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ WORKFLOW DEEP-DIVE ═══════════════════════ -->
+    <section class="workflow" id="workflow">
+      <div class="container">
+        <div class="wf-header reveal-up">
+          <span class="eyebrow">Platform Features</span>
+          <h2 class="wf-title">Every feature your<br /><em>workshop needs.</em></h2>
+        </div>
+
+        <!-- Feature Block 1: Measure -->
+        <div class="feature-block reveal-up" id="feat-measure">
+          <div class="feat-text">
+            <span class="feat-tag">01 / Measure</span>
+            <h3>Capture every detail. Instantly.</h3>
+            <p>Replace paper notes and site photos scattered across WhatsApp. Enter client info and room dimensions
+              directly into Khizana. Every project is clean, searchable, and ready to design.</p>
+            <ul class="feat-list">
+              <li>Client name, site, and contact details</li>
+              <li>Room dimensions with multiple rooms per project</li>
+              <li>Site photos attached to project</li>
+              <li>Instant project dashboard view</li>
+            </ul>
+          </div>
+          <div class="feat-visual">
+            <div class="feat-browser-frame">
+              <div class="fbf-bar">
+                <span class="fbf-dot r"></span><span class="fbf-dot y"></span><span class="fbf-dot g"></span>
+                <span class="fbf-url">app.khizana.io</span>
+              </div>
+              <img src="dashboard_main.png" alt="Khizana measurement and project dashboard" class="feat-img" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Block 2: 3D -->
+        <div class="feature-block feature-block-rev reveal-up" id="feat-3d">
+          <div class="feat-text">
+            <span class="feat-tag">02 &amp; 03 / Generate + Customize</span>
+            <h3>3D design in seconds. Not days.</h3>
+            <p>Enter the measurements — Khizana generates fitted wardrobe layouts instantly. Customize door styles,
+              interiors, materials, colours, and finishes. See it all update live in photorealistic 3D.</p>
+            <ul class="feat-list">
+              <li>Multiple layout options, generated instantly</li>
+              <li>Live 3D preview updates as you customize</li>
+              <li>50+ materials, finishes, and hardware options</li>
+              <li>Interior configuration: drawers, shelves, hanging rails</li>
+            </ul>
+          </div>
+          <div class="feat-visual">
+            <div class="feat-browser-frame">
+              <div class="fbf-bar">
+                <span class="fbf-dot r"></span><span class="fbf-dot y"></span><span class="fbf-dot g"></span>
+                <span class="fbf-url">app.khizana.io/design/3d-view</span>
+              </div>
+              <img src="dashboard_3d.png" alt="Khizana 3D wardrobe visualization" class="feat-img" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Block 3: Proposal -->
+        <div class="feature-block reveal-up" id="feat-proposal">
+          <div class="feat-text">
+            <span class="feat-tag">04a / Present</span>
+            <h3>A proposal that wows clients.</h3>
+            <p>Share a stunning digital proposal — 3D views, itemized quotation, and an approval button. Your client
+              sees it on their phone and can approve in one tap. No meetings, no printouts.</p>
+            <ul class="feat-list">
+              <li>Beautiful proposal link via WhatsApp or email</li>
+              <li>3D renders embedded in the proposal</li>
+              <li>One-tap client approval</li>
+              <li>Client revision request with comments</li>
+            </ul>
+          </div>
+          <div class="feat-visual">
+            <div class="feat-browser-frame">
+              <div class="fbf-bar">
+                <span class="fbf-dot r"></span><span class="fbf-dot y"></span><span class="fbf-dot g"></span>
+                <span class="fbf-url">app.khizana.io/proposal/client-view</span>
+              </div>
+              <img src="dashboard_proposal.png" alt="Khizana client proposal page" class="feat-img" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Block 4: Quotation -->
+        <div class="feature-block feature-block-rev reveal-up" id="feat-quotation">
+          <div class="feat-text">
+            <span class="feat-tag">04b / Approve</span>
+            <h3>Quotation and workshop docs — auto-generated.</h3>
+            <p>Once the design is approved, Khizana instantly produces the full itemized quotation in AED and the
+              workshop cut sheets. No more manual spreadsheets. No errors.</p>
+            <ul class="feat-list">
+              <li>Itemized AED quotation with margins</li>
+              <li>PDF export for client and records</li>
+              <li>Workshop cut sheets and production documents</li>
+              <li>Digital approval signature trail</li>
+            </ul>
+          </div>
+          <div class="feat-visual">
+            <div class="feat-browser-frame">
+              <div class="fbf-bar">
+                <span class="fbf-dot r"></span><span class="fbf-dot y"></span><span class="fbf-dot g"></span>
+                <span class="fbf-url">app.khizana.io/quotation</span>
+              </div>
+              <img src="dashboard_quotation.png" alt="Khizana auto-generated quotation" class="feat-img" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ TRUST ═══════════════════════ -->
+    <section class="trust" id="trust">
+      <div class="container">
+        <div class="trust-header reveal-up">
+          <span class="eyebrow">Why Workshops Choose Khizana</span>
+          <h2 class="trust-title">Professional software.<br /><em>Built for real workflows.</em></h2>
+        </div>
+
+        <div class="stats-row reveal-up">
+          <div class="stat" id="st1">
+            <strong class="stat-n" data-target="95">0</strong><span class="stat-u">%</span>
+            <p>Faster quotation delivery</p>
+          </div>
+          <div class="stat" id="st2">
+            <strong class="stat-n" data-target="500">0</strong><span class="stat-u">+</span>
+            <p>Active workshops</p>
+          </div>
+          <div class="stat" id="st3">
+            <strong class="stat-n" data-target="3">0</strong>
+            <p>GCC Countries</p>
+          </div>
+          <div class="stat" id="st4">
+            <strong class="stat-n" data-target="10000">0</strong><span class="stat-u">+</span>
+            <p>Projects completed</p>
+          </div>
+        </div>
+
+        <div class="pillars reveal-up">
+          <div class="pillar" id="p1">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <rect x="2" y="2" width="10" height="22" rx="2" fill="#C8A96E" opacity="0.9" />
+                <rect x="14" y="2" width="10" height="22" rx="2" fill="#C8A96E" opacity="0.4" />
+              </svg>
+            </div>
+            <h3>Designed for Workshops</h3>
+            <p>Every feature built around real carpentry and wardrobe fabrication — not generic design tools.</p>
+          </div>
+          <div class="pillar" id="p2">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <circle cx="13" cy="13" r="10" stroke="#C8A96E" stroke-width="1.6" />
+                <path d="M8.5 13l3 3 6-7" stroke="#C8A96E" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>UAE &amp; GCC Ready</h3>
+            <p>AED pricing, Arabic support, and workflows tuned to Gulf business culture.</p>
+          </div>
+          <div class="pillar" id="p3">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <rect x="4" y="8" width="18" height="12" rx="2" stroke="#C8A96E" stroke-width="1.6" />
+                <path d="M9 8V7a4 4 0 018 0v1" stroke="#C8A96E" stroke-width="1.6" />
+                <circle cx="13" cy="14" r="2" fill="#C8A96E" />
+              </svg>
+            </div>
+            <h3>Secure &amp; Reliable</h3>
+            <p>Your client data and project files are fully secure. Role-based access for your whole team.</p>
+          </div>
+          <div class="pillar" id="p4">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <path d="M4 20l5.5-6 4 4 7.5-10" stroke="#C8A96E" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Scales With You</h3>
+            <p>From solo workshop to multi-branch showroom — Khizana grows at every stage.</p>
+          </div>
+        </div>
+
+        <div class="testimonials reveal-up">
+          <div class="tcard" id="tc1">
+            <div class="tcard-quote">"</div>
+            <p>Before Khizana, I was sending WhatsApp photos and waiting 3 days for a quote. Now I walk out of the site
+              and send a complete proposal in 15 minutes.</p>
+            <div class="tcard-author">
+              <div class="tava">M</div>
+              <div>
+                <strong>Mohammed Al-Hammadi</strong>
+                <span>Owner, Hammadi Carpentry — Dubai</span>
+              </div>
+            </div>
+          </div>
+          <div class="tcard" id="tc2">
+            <div class="tcard-quote">"</div>
+            <p>My clients are shocked when they see the 3D visualization. They approve faster and there are zero
+              misunderstandings about the final product.</p>
+            <div class="tcard-author">
+              <div class="tava">F</div>
+              <div>
+                <strong>Fatima Al-Suwaidi</strong>
+                <span>Interior Fabricator — Abu Dhabi</span>
+              </div>
+            </div>
+          </div>
+          <div class="tcard" id="tc3">
+            <div class="tcard-quote">"</div>
+            <p>We scaled from 8 to 25 projects per month. The automatic workshop documents alone save us hours every
+              week. It is essential.</p>
+            <div class="tcard-author">
+              <div class="tava">K</div>
+              <div>
+                <strong>Khalid Bin Rashid</strong>
+                <span>GM, Elite Wardrobes — Sharjah</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ PRICING ═══════════════════════ -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="pricing-header reveal-up">
+          <span class="eyebrow">Simple Pricing</span>
+          <h2 class="pricing-title">Choose your plan.<br /><em>Start for free.</em></h2>
+          <p class="pricing-sub">No hidden fees. Cancel anytime. Upgrade as you grow.</p>
+        </div>
+
+        <div class="billing-switch reveal-up" id="billing-switch">
+          <button class="bs-btn active" id="toggle-monthly" aria-pressed="true">Monthly</button>
+          <button class="bs-btn" id="toggle-annual" aria-pressed="false">
+            Annual <span class="save-chip">Save 20%</span>
+          </button>
+        </div>
+
+        <div class="plan-grid reveal-up">
+          <div class="plan" id="plan-free">
+            <div class="plan-top">
+              <span class="plan-name">Free</span>
+              <div class="plan-price">
+                <span class="pp-cur">AED</span>
+                <span class="pp-amt" data-monthly="0" data-annual="0">0</span>
+                <span class="pp-mo">/mo</span>
+              </div>
+              <p class="plan-desc">Try Khizana. No credit card required.</p>
+            </div>
+            <ul class="plan-feats">
+              <li class="on">3 active projects</li>
+              <li class="on">Basic wardrobe layouts</li>
+              <li class="on">Client proposal link</li>
+              <li class="on">Khizana watermark</li>
+              <li class="off">3D visualization</li>
+              <li class="off">Auto quotation</li>
+            </ul>
+            <a href="#" class="btn-plan-outline" id="cta-plan-free">Get Started Free</a>
+          </div>
+
+          <div class="plan" id="plan-starter">
+            <div class="plan-top">
+              <span class="plan-name">Starter</span>
+              <div class="plan-price">
+                <span class="pp-cur">AED</span>
+                <span class="pp-amt" data-monthly="179" data-annual="143">179</span>
+                <span class="pp-mo">/mo</span>
+              </div>
+              <p class="plan-desc">For growing workshops going fully digital.</p>
+            </div>
+            <ul class="plan-feats">
+              <li class="on">20 active projects</li>
+              <li class="on">All wardrobe layouts</li>
+              <li class="on">3D visualization</li>
+              <li class="on">Auto quotation</li>
+              <li class="on">WhatsApp sharing</li>
+              <li class="off">Workshop documents</li>
+            </ul>
+            <a href="#" class="btn-plan-outline" id="cta-plan-starter">Start Starter</a>
+          </div>
+
+          <div class="plan plan-featured" id="plan-pro">
+            <div class="feat-badge">Most Popular</div>
+            <div class="plan-top">
+              <span class="plan-name">Pro</span>
+              <div class="plan-price">
+                <span class="pp-cur">AED</span>
+                <span class="pp-amt" data-monthly="349" data-annual="279">349</span>
+                <span class="pp-mo">/mo</span>
+              </div>
+              <p class="plan-desc">The complete Khizana for serious workshops.</p>
+            </div>
+            <ul class="plan-feats">
+              <li class="on">Unlimited projects</li>
+              <li class="on">All layouts + custom</li>
+              <li class="on">3D visualization</li>
+              <li class="on">Auto quotation + PDF</li>
+              <li class="on">Workshop cut sheets</li>
+              <li class="on">5 team members</li>
+            </ul>
+            <a href="#" class="btn-plan-primary" id="cta-plan-pro">Start Pro Plan</a>
+          </div>
+
+          <div class="plan" id="plan-ent">
+            <div class="plan-top">
+              <span class="plan-name">Enterprise</span>
+              <div class="plan-price">
+                <span class="pp-amt pp-custom">Custom</span>
+              </div>
+              <p class="plan-desc">Multi-branch showrooms and large operations.</p>
+            </div>
+            <ul class="plan-feats">
+              <li class="on">Everything in Pro</li>
+              <li class="on">Unlimited team members</li>
+              <li class="on">Custom branding</li>
+              <li class="on">API access</li>
+              <li class="on">Dedicated account manager</li>
+              <li class="on">Priority onboarding</li>
+            </ul>
+            <a href="#" class="btn-plan-outline" id="cta-plan-ent">Talk to Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ CTA ═══════════════════════ -->
+    <section class="cta-sec" id="cta">
+      <div class="cta-bg-shape" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-inner reveal-up">
+          <span class="eyebrow eyebrow-light">Ready to transform your workshop?</span>
+          <h2 class="cta-h2">
+            Start designing your<br />
+            <em>first wardrobe — free.</em>
+          </h2>
+          <p class="cta-p">Join 500+ workshops across UAE &amp; GCC who replaced manual chaos with Khizana. No credit
+            card required.</p>
+          <div class="cta-btns">
+            <a href="#" class="btn-primary btn-xl" id="cta-final-start">
+              Start Designing Free →
+            </a>
+            <a href="#" class="btn-outline btn-xl" id="cta-final-demo">Request a Demo</a>
+          </div>
+          <p class="cta-note">Free plan available. Starter from AED 179/month.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" id="footer-logo">
+            <svg class="logo-mark" width="30" height="30" viewBox="0 0 34 34" fill="none">
+              <rect x="2" y="2" width="14" height="30" rx="3" fill="#C8A96E" />
+              <rect x="18" y="2" width="14" height="30" rx="3" fill="#C8A96E" opacity="0.45" />
+              <rect x="14" y="2" width="4" height="30" fill="white" />
+              <circle cx="11" cy="17" r="1.8" fill="white" />
+              <circle cx="23" cy="17" r="1.8" fill="white" />
+            </svg>
+            <span class="logo-word">khizana</span>
+          </a>
+          <p class="footer-tagline">Smart wardrobe design.<br />Built for the Gulf.</p>
+          <p class="footer-ar" lang="ar" dir="rtl">تصميم أفضل. عملاء أكثر.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#steps" id="fl-steps">How it works</a></li>
+            <li><a href="#pricing" id="fl-pricing">Pricing</a></li>
+            <li><a href="#" id="fl-new">What's new</a></li>
+            <li><a href="#" id="fl-road">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#" id="fl-about">About</a></li>
+            <li><a href="#" id="fl-blog">Blog</a></li>
+            <li><a href="#" id="fl-careers">Careers</a></li>
+            <li><a href="#" id="fl-contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#" id="fl-privacy">Privacy Policy</a></li>
+            <li><a href="#" id="fl-terms">Terms of Service</a></li>
+            <li><a href="#" id="fl-cookies">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Khizana Technologies. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" id="fs-li" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <rect x="2" y="2" width="14" height="14" rx="3" stroke="currentColor" stroke-width="1.3" />
+              <path d="M5.5 8v4.5M5.5 5.5v.5M8 8v4.5M8 10c0-1.1.9-2 2-2s2 .9 2 2v2.5" stroke="currentColor"
+                stroke-width="1.3" stroke-linecap="round" />
+            </svg>
+          </a>
+          <a href="#" id="fs-ig" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <rect x="2" y="2" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.3" />
+              <circle cx="9" cy="9" r="3" stroke="currentColor" stroke-width="1.3" />
+              <circle cx="13" cy="5" r="0.8" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="#" id="fs-wa" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.3" />
+              <path d="M5.5 12.5l1.2-3.3A4.5 4.5 0 1112.5 12l-3.3 1.2-1.5-1.5.5-1.5-1.5.5-1.2-1.2z"
+                stroke="currentColor" stroke-width="1" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="animations.js"></script>
+</body>
+
+</html>
